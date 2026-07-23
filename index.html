@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>クリッカーゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>✨ クリッカーゲーム</h1>
+
+    <p class="count" id="count">0</p>
+    <p class="sub-info">1クリックあたり <span id="clickPower">1</span> ポイント</p>
+
+    <button id="clickButton" class="click-btn">クリック!</button>
+
+    <div class="shop">
+      <h2>ショップ</h2>
+      <div class="shop-item">
+        <div class="shop-item-info">
+          <span class="shop-item-name">クリック強化</span>
+          <span class="shop-item-desc">1クリックの獲得量 +1</span>
+        </div>
+        <button id="buyPowerButton" class="buy-btn">
+          購入 (<span id="powerCost">10</span>pt)
+        </button>
+      </div>
+    </div>
+
+    <button id="resetButton" class="reset-btn">リセット</button>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
